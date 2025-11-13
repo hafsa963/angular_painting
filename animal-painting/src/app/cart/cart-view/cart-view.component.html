@@ -1,0 +1,49 @@
+<div class="cart-container">
+  <h2 class="cart-title">🛒 Your Shopping Cart</h2>
+
+ 
+
+     <div *ngFor="let item of cartIteams"   > 
+          <p class="name"> <span>{{ item.name}}</span> </p>   
+        <p class="price"> <span>{{ item.price}}</span> </p>
+
+        
+           
+</div>
+
+  <mat-card  class="cart-item-card">
+      <mat-list-item>
+        
+        <button mat-flat-button color="accent" (click)="clearcart()" style="flex-wrap: wrap;">clear</button>
+     
+
+      </mat-list-item>
+   
+      <mat-list-item> 
+ 
+     <button mat-raised-button color="accent" (click)="checkOut()">Proceed to Checkout</button>
+      
+    </mat-list-item>
+
+
+
+    <div class="cart-summary"  >
+    <h3 style="font-weight: 600;">Total Amount: {{  getAllPrice() }}</h3>
+   </div>
+          
+    
+ 
+      
+   
+       
+
+
+  </mat-card>
+
+  
+
+  <!-- <p *ngIf="cartItems.length === 0" class="empty">Your cart is empty 🛍️</p> -->
+</div>
+
+ 
+
